@@ -50,10 +50,11 @@ day is more than 8× their median daily visits (219 games, 0 breakouts).
 ## Local results (kit checker, bar 0.4)
 
 Dev total **92/100**: the brief example scores 1.0, 11 of 12 practice
-snapshots pass. The one miss is a quiet week whose one predictable
-breakout sat at rank 5 and whose other breakout was flat in the snapshot
-and only rose afterwards. All three no-breakout practice weeks are
-answered with the empty list (score 1.0 each).
+snapshots pass (p02 0.704, p03 0.765, p04 0.509, p05 0.442, p06 0.567,
+p07 0.592, p08 0.936, p09 0.581). The one miss is a quiet week whose one
+predictable breakout sat at rank 5 and whose other breakout was flat in
+the snapshot and only rose afterwards. All three no-breakout practice
+weeks are answered with the empty list (score 1.0 each).
 Leave-one-case-out validation of the same model: mean score 0.681,
 11/12 passed. Two runs over the whole set are byte-identical; the full
-13-case run takes ~0.15 s.
+13-case run takes ~0.16 s.
